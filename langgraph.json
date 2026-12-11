@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "informa": "informa.graph:graph",
+    "agent": "informa.graph:graph"
+  },
+  "env": ".env"
+}

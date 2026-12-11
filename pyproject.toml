@@ -1,0 +1,30 @@
+[project]
+name = "informa-br-poc"
+version = "0.1.0"
+description = "PoC multiagente (LangGraph) para pedidos de acesso à informação usando a API do Portal da Transparência"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=1.0",
+    "langchain>=1.0",
+    "langchain-openai>=1.0",
+    "langchain-google-genai>=4.0",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["langgraph-cli[inmem]>=0.4", "pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+informa = ["catalogo.json", "data/*.csv", "data/*.jsonl.gz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

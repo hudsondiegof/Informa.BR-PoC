@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.egg-info/
+.langgraph_api/
+relatorios/
+.pytest_cache/
+.claude/settings.local.json
+
+# Arquivos locais do assistente
+CLAUDE.md
+.claude/
+figuras/

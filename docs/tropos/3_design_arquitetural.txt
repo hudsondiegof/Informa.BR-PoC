@@ -1,0 +1,938 @@
+{
+  "actors": [
+    {
+      "id": "e106",
+      "text": "Cidadão",
+      "type": "istar.Role",
+      "x": 30,
+      "y": 420,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e107",
+          "text": "Informação pública obtida",
+          "type": "istar.Goal",
+          "x": 140,
+          "y": 450,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e108",
+      "text": "Triagem",
+      "type": "istar.Agent",
+      "x": 300,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e109",
+          "text": "Pedido interpretado",
+          "type": "istar.Goal",
+          "x": 420,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e110",
+          "text": "Extrair entidades",
+          "type": "istar.Task",
+          "x": 310,
+          "y": 170,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e111",
+          "text": "Resolver códigos de órgão e município",
+          "type": "istar.Task",
+          "x": 440,
+          "y": 170,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e114",
+      "text": "Precedentes (RAG)",
+      "type": "istar.Agent",
+      "x": 300,
+      "y": 760,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e115",
+          "text": "Casos semelhantes recuperados",
+          "type": "istar.Goal",
+          "x": 410,
+          "y": 790,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e116",
+          "text": "Buscar por BM25",
+          "type": "istar.Task",
+          "x": 370,
+          "y": 900,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e118",
+      "text": "Supervisor",
+      "type": "istar.Agent",
+      "x": 750,
+      "y": 380,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e119",
+          "text": "Plano de consultas definido",
+          "type": "istar.Goal",
+          "x": 870,
+          "y": 400,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e120",
+          "text": "Escolher especialistas e parâmetros",
+          "type": "istar.Task",
+          "x": 790,
+          "y": 510,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e121",
+          "text": "Poucas chamadas inúteis",
+          "type": "istar.Quality",
+          "x": 990,
+          "y": 520,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e124",
+      "text": "Especialistas ReAct (x6)",
+      "type": "istar.Agent",
+      "x": 1150,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e125",
+          "text": "Dados obtidos",
+          "type": "istar.Goal",
+          "x": 1270,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e126",
+          "text": "Chamar endpoints do grupo",
+          "type": "istar.Task",
+          "x": 1160,
+          "y": 170,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e127",
+          "text": "Paginar e encadear consultas",
+          "type": "istar.Task",
+          "x": 1300,
+          "y": 170,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e130",
+      "text": "Redator",
+      "type": "istar.Agent",
+      "x": 1550,
+      "y": 380,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e131",
+          "text": "Rascunho fiel e claro",
+          "type": "istar.Goal",
+          "x": 1670,
+          "y": 400,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e132",
+          "text": "Citar as fontes [n]",
+          "type": "istar.Task",
+          "x": 1560,
+          "y": 510,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e133",
+          "text": "Indicar ressalvas de dado parcial",
+          "type": "istar.Task",
+          "x": 1700,
+          "y": 510,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e134",
+          "text": "Linguagem simples",
+          "type": "istar.Quality",
+          "x": 1630,
+          "y": 620,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e138",
+      "text": "Juiz orquestrador",
+      "type": "istar.Agent",
+      "x": 1550,
+      "y": 760,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e139",
+          "text": "Rascunho verificado e rota decidida",
+          "type": "istar.Goal",
+          "x": 1690,
+          "y": 790,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e140",
+          "text": "Checar citações e somas (código)",
+          "type": "istar.Task",
+          "x": 1530,
+          "y": 900,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e141",
+          "text": "Avaliar fidelidade, cobertura e clareza (LLM)",
+          "type": "istar.Task",
+          "x": 1710,
+          "y": 900,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e142",
+          "text": "Decidir: entregar, reescrever, buscar mais ou replanejar",
+          "type": "istar.Task",
+          "x": 1900,
+          "y": 900,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e143",
+          "text": "Fidelidade às fontes",
+          "type": "istar.Quality",
+          "x": 1640,
+          "y": 1030,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e144",
+          "text": "Custo controlado",
+          "type": "istar.Quality",
+          "x": 1900,
+          "y": 1040,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e151",
+      "text": "Entregar",
+      "type": "istar.Agent",
+      "x": 2000,
+      "y": 420,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e152",
+          "text": "Resposta publicada com fontes",
+          "type": "istar.Goal",
+          "x": 2110,
+          "y": 440,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e153",
+          "text": "Anexar a lista de fontes",
+          "type": "istar.Task",
+          "x": 2070,
+          "y": 550,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e155",
+      "text": "API do Portal",
+      "type": "istar.Agent",
+      "x": 1150,
+      "y": 760,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e156",
+          "text": "Dados federais publicados",
+          "type": "istar.Goal",
+          "x": 1260,
+          "y": 790,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e157",
+      "text": "Base CGU (Fala.BR)",
+      "type": "istar.Agent",
+      "x": 30,
+      "y": 760,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e158",
+          "text": "Pedidos e respostas publicados",
+          "type": "istar.Goal",
+          "x": 140,
+          "y": 790,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "e159",
+      "text": "Mensagem do pedido",
+      "type": "istar.Resource",
+      "x": 180,
+      "y": 260,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e110",
+      "target": "e107"
+    },
+    {
+      "id": "e162",
+      "text": "Base de precedentes",
+      "type": "istar.Resource",
+      "x": 200,
+      "y": 960,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e116",
+      "target": "e158"
+    },
+    {
+      "id": "e165",
+      "text": "Entidades",
+      "type": "istar.Resource",
+      "x": 620,
+      "y": 280,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e120",
+      "target": "e109"
+    },
+    {
+      "id": "e168",
+      "text": "Precedentes recuperados",
+      "type": "istar.Resource",
+      "x": 620,
+      "y": 640,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e120",
+      "target": "e115"
+    },
+    {
+      "id": "e171",
+      "text": "Ordem do juiz",
+      "type": "istar.Resource",
+      "x": 1250,
+      "y": 640,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e120",
+      "target": "e142"
+    },
+    {
+      "id": "e174",
+      "text": "Tarefa de consulta",
+      "type": "istar.Resource",
+      "x": 1000,
+      "y": 280,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e126",
+      "target": "e120"
+    },
+    {
+      "id": "e177",
+      "text": "Dados da API",
+      "type": "istar.Resource",
+      "x": 1180,
+      "y": 470,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e126",
+      "target": "e156"
+    },
+    {
+      "id": "e180",
+      "text": "Resultados numerados",
+      "type": "istar.Resource",
+      "x": 1450,
+      "y": 260,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e132",
+      "target": "e125"
+    },
+    {
+      "id": "e183",
+      "text": "Críticas do juiz",
+      "type": "istar.Resource",
+      "x": 1990,
+      "y": 700,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e133",
+      "target": "e142"
+    },
+    {
+      "id": "e186",
+      "text": "Rascunho",
+      "type": "istar.Resource",
+      "x": 1460,
+      "y": 700,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e140",
+      "target": "e131"
+    },
+    {
+      "id": "e189",
+      "text": "Rascunho aprovado",
+      "type": "istar.Goal",
+      "x": 2150,
+      "y": 760,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e153",
+      "target": "e142"
+    },
+    {
+      "id": "e192",
+      "text": "Resposta com fontes",
+      "type": "istar.Goal",
+      "x": 1100,
+      "y": 1180,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e107",
+      "target": "e152"
+    }
+  ],
+  "links": [
+    {
+      "id": "e112",
+      "type": "istar.AndRefinementLink",
+      "source": "e110",
+      "target": "e109"
+    },
+    {
+      "id": "e113",
+      "type": "istar.AndRefinementLink",
+      "source": "e111",
+      "target": "e109"
+    },
+    {
+      "id": "e117",
+      "type": "istar.AndRefinementLink",
+      "source": "e116",
+      "target": "e115"
+    },
+    {
+      "id": "e122",
+      "type": "istar.AndRefinementLink",
+      "source": "e120",
+      "target": "e119"
+    },
+    {
+      "id": "e123",
+      "type": "istar.ContributionLink",
+      "source": "e120",
+      "target": "e121",
+      "label": "help"
+    },
+    {
+      "id": "e128",
+      "type": "istar.AndRefinementLink",
+      "source": "e126",
+      "target": "e125"
+    },
+    {
+      "id": "e129",
+      "type": "istar.AndRefinementLink",
+      "source": "e127",
+      "target": "e125"
+    },
+    {
+      "id": "e135",
+      "type": "istar.AndRefinementLink",
+      "source": "e132",
+      "target": "e131"
+    },
+    {
+      "id": "e136",
+      "type": "istar.AndRefinementLink",
+      "source": "e133",
+      "target": "e131"
+    },
+    {
+      "id": "e137",
+      "type": "istar.ContributionLink",
+      "source": "e133",
+      "target": "e134",
+      "label": "hurt"
+    },
+    {
+      "id": "e145",
+      "type": "istar.AndRefinementLink",
+      "source": "e140",
+      "target": "e139"
+    },
+    {
+      "id": "e146",
+      "type": "istar.AndRefinementLink",
+      "source": "e141",
+      "target": "e139"
+    },
+    {
+      "id": "e147",
+      "type": "istar.AndRefinementLink",
+      "source": "e142",
+      "target": "e139"
+    },
+    {
+      "id": "e148",
+      "type": "istar.ContributionLink",
+      "source": "e140",
+      "target": "e143",
+      "label": "make"
+    },
+    {
+      "id": "e149",
+      "type": "istar.ContributionLink",
+      "source": "e141",
+      "target": "e143",
+      "label": "help"
+    },
+    {
+      "id": "e150",
+      "type": "istar.ContributionLink",
+      "source": "e142",
+      "target": "e144",
+      "label": "hurt"
+    },
+    {
+      "id": "e154",
+      "type": "istar.AndRefinementLink",
+      "source": "e153",
+      "target": "e152"
+    },
+    {
+      "id": "e160",
+      "type": "istar.DependencyLink",
+      "source": "e110",
+      "target": "e159"
+    },
+    {
+      "id": "e161",
+      "type": "istar.DependencyLink",
+      "source": "e159",
+      "target": "e107"
+    },
+    {
+      "id": "e163",
+      "type": "istar.DependencyLink",
+      "source": "e116",
+      "target": "e162"
+    },
+    {
+      "id": "e164",
+      "type": "istar.DependencyLink",
+      "source": "e162",
+      "target": "e158"
+    },
+    {
+      "id": "e166",
+      "type": "istar.DependencyLink",
+      "source": "e120",
+      "target": "e165"
+    },
+    {
+      "id": "e167",
+      "type": "istar.DependencyLink",
+      "source": "e165",
+      "target": "e109"
+    },
+    {
+      "id": "e169",
+      "type": "istar.DependencyLink",
+      "source": "e120",
+      "target": "e168"
+    },
+    {
+      "id": "e170",
+      "type": "istar.DependencyLink",
+      "source": "e168",
+      "target": "e115"
+    },
+    {
+      "id": "e172",
+      "type": "istar.DependencyLink",
+      "source": "e120",
+      "target": "e171"
+    },
+    {
+      "id": "e173",
+      "type": "istar.DependencyLink",
+      "source": "e171",
+      "target": "e142"
+    },
+    {
+      "id": "e175",
+      "type": "istar.DependencyLink",
+      "source": "e126",
+      "target": "e174"
+    },
+    {
+      "id": "e176",
+      "type": "istar.DependencyLink",
+      "source": "e174",
+      "target": "e120"
+    },
+    {
+      "id": "e178",
+      "type": "istar.DependencyLink",
+      "source": "e126",
+      "target": "e177"
+    },
+    {
+      "id": "e179",
+      "type": "istar.DependencyLink",
+      "source": "e177",
+      "target": "e156"
+    },
+    {
+      "id": "e181",
+      "type": "istar.DependencyLink",
+      "source": "e132",
+      "target": "e180"
+    },
+    {
+      "id": "e182",
+      "type": "istar.DependencyLink",
+      "source": "e180",
+      "target": "e125"
+    },
+    {
+      "id": "e184",
+      "type": "istar.DependencyLink",
+      "source": "e133",
+      "target": "e183"
+    },
+    {
+      "id": "e185",
+      "type": "istar.DependencyLink",
+      "source": "e183",
+      "target": "e142"
+    },
+    {
+      "id": "e187",
+      "type": "istar.DependencyLink",
+      "source": "e140",
+      "target": "e186"
+    },
+    {
+      "id": "e188",
+      "type": "istar.DependencyLink",
+      "source": "e186",
+      "target": "e131"
+    },
+    {
+      "id": "e190",
+      "type": "istar.DependencyLink",
+      "source": "e153",
+      "target": "e189"
+    },
+    {
+      "id": "e191",
+      "type": "istar.DependencyLink",
+      "source": "e189",
+      "target": "e142"
+    },
+    {
+      "id": "e193",
+      "type": "istar.DependencyLink",
+      "source": "e107",
+      "target": "e192"
+    },
+    {
+      "id": "e194",
+      "type": "istar.DependencyLink",
+      "source": "e192",
+      "target": "e152"
+    }
+  ],
+  "display": {
+    "e107": {
+      "width": 122,
+      "height": 42
+    },
+    "e109": {
+      "width": 104,
+      "height": 42
+    },
+    "e110": {
+      "width": 98,
+      "height": 42
+    },
+    "e111": {
+      "width": 158,
+      "height": 56
+    },
+    "e108": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e115": {
+      "width": 134,
+      "height": 56
+    },
+    "e114": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e119": {
+      "width": 128,
+      "height": 42
+    },
+    "e120": {
+      "width": 152,
+      "height": 56
+    },
+    "e121": {
+      "width": 116,
+      "height": 42
+    },
+    "e118": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e126": {
+      "width": 122,
+      "height": 42
+    },
+    "e127": {
+      "width": 131,
+      "height": 42
+    },
+    "e124": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e131": {
+      "width": 110,
+      "height": 42
+    },
+    "e132": {
+      "width": 104,
+      "height": 42
+    },
+    "e133": {
+      "width": 146,
+      "height": 56
+    },
+    "e134": {
+      "width": 98,
+      "height": 42
+    },
+    "e130": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e139": {
+      "width": 152,
+      "height": 56
+    },
+    "e140": {
+      "width": 143,
+      "height": 56
+    },
+    "e141": {
+      "width": 170,
+      "height": 56
+    },
+    "e142": {
+      "width": 170,
+      "height": 56
+    },
+    "e143": {
+      "width": 107,
+      "height": 42
+    },
+    "e138": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e152": {
+      "width": 134,
+      "height": 56
+    },
+    "e153": {
+      "width": 119,
+      "height": 42
+    },
+    "e151": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e156": {
+      "width": 122,
+      "height": 42
+    },
+    "e158": {
+      "width": 137,
+      "height": 56
+    },
+    "e159": {
+      "width": 101,
+      "height": 42
+    },
+    "e162": {
+      "width": 104,
+      "height": 42
+    },
+    "e168": {
+      "width": 116,
+      "height": 42
+    },
+    "e174": {
+      "width": 101,
+      "height": 42
+    },
+    "e180": {
+      "width": 107,
+      "height": 42
+    },
+    "e189": {
+      "width": 98,
+      "height": 42
+    },
+    "e192": {
+      "width": 104,
+      "height": 42
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+  "diagram": {
+    "width": 2300,
+    "height": 1250,
+    "name": "Informa.BR - 3. Design arquitetural",
+    "customProperties": {
+      "Description": "O Informa.BR decomposto nos agentes do grafo LangGraph (README, seção 8.3)."
+    }
+  }
+}

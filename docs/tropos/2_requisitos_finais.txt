@@ -1,0 +1,612 @@
+{
+  "actors": [
+    {
+      "id": "e47",
+      "text": "Cidadão",
+      "type": "istar.Role",
+      "x": 40,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e48",
+          "text": "Informação pública obtida",
+          "type": "istar.Goal",
+          "x": 170,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e49",
+          "text": "Perguntar ao Informa.BR",
+          "type": "istar.Task",
+          "x": 90,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e50",
+          "text": "Registrar pedido no Fala.BR",
+          "type": "istar.Task",
+          "x": 270,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e51",
+          "text": "Resposta rápida",
+          "type": "istar.Quality",
+          "x": 60,
+          "y": 340,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e52",
+          "text": "Linguagem compreensível",
+          "type": "istar.Quality",
+          "x": 200,
+          "y": 360,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e53",
+          "text": "Informação confiável",
+          "type": "istar.Quality",
+          "x": 330,
+          "y": 330,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e59",
+      "text": "Informa.BR",
+      "type": "istar.Agent",
+      "x": 640,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e60",
+          "text": "Pedido respondido com fontes",
+          "type": "istar.Goal",
+          "x": 880,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e61",
+          "text": "Interpretar o pedido",
+          "type": "istar.Task",
+          "x": 680,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e62",
+          "text": "Recuperar precedentes",
+          "type": "istar.Task",
+          "x": 820,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e63",
+          "text": "Consultar a API",
+          "type": "istar.Task",
+          "x": 960,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e64",
+          "text": "Redigir a resposta",
+          "type": "istar.Task",
+          "x": 1090,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e65",
+          "text": "Verificar a resposta",
+          "type": "istar.Task",
+          "x": 1220,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e66",
+          "text": "Fidelidade às fontes",
+          "type": "istar.Quality",
+          "x": 760,
+          "y": 360,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e67",
+          "text": "Custo controlado",
+          "type": "istar.Quality",
+          "x": 960,
+          "y": 380,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e68",
+          "text": "Rapidez",
+          "type": "istar.Quality",
+          "x": 1160,
+          "y": 360,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e80",
+      "text": "API do Portal da Transparência",
+      "type": "istar.Agent",
+      "x": 640,
+      "y": 620,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e81",
+          "text": "Dados federais publicados",
+          "type": "istar.Goal",
+          "x": 760,
+          "y": 660,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e82",
+      "text": "Base CGU (Fala.BR)",
+      "type": "istar.Agent",
+      "x": 960,
+      "y": 620,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e83",
+          "text": "Pedidos e respostas publicados",
+          "type": "istar.Goal",
+          "x": 1080,
+          "y": 660,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e84",
+      "text": "Provedor de LLM",
+      "type": "istar.Agent",
+      "x": 1300,
+      "y": 620,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e85",
+          "text": "Inferência disponível",
+          "type": "istar.Goal",
+          "x": 1420,
+          "y": 660,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e86",
+      "text": "Órgão público (SIC)",
+      "type": "istar.Agent",
+      "x": 40,
+      "y": 620,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e87",
+          "text": "Pedidos respondidos no prazo legal",
+          "type": "istar.Goal",
+          "x": 160,
+          "y": 660,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "e88",
+      "text": "Resposta com fontes",
+      "type": "istar.Goal",
+      "x": 500,
+      "y": 130,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e49",
+      "target": "e60"
+    },
+    {
+      "id": "e91",
+      "text": "Resposta confiável",
+      "type": "istar.Quality",
+      "x": 520,
+      "y": 300,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e53",
+      "target": "e66"
+    },
+    {
+      "id": "e94",
+      "text": "Dados consultados",
+      "type": "istar.Resource",
+      "x": 820,
+      "y": 520,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e63",
+      "target": "e81"
+    },
+    {
+      "id": "e97",
+      "text": "Precedentes",
+      "type": "istar.Resource",
+      "x": 980,
+      "y": 520,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e62",
+      "target": "e83"
+    },
+    {
+      "id": "e100",
+      "text": "Inferência",
+      "type": "istar.Resource",
+      "x": 1290,
+      "y": 500,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e64",
+      "target": "e85"
+    },
+    {
+      "id": "e103",
+      "text": "Pedido formal (fora da API)",
+      "type": "istar.Goal",
+      "x": 240,
+      "y": 500,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e50",
+      "target": "e87"
+    }
+  ],
+  "links": [
+    {
+      "id": "e54",
+      "type": "istar.OrRefinementLink",
+      "source": "e49",
+      "target": "e48"
+    },
+    {
+      "id": "e55",
+      "type": "istar.OrRefinementLink",
+      "source": "e50",
+      "target": "e48"
+    },
+    {
+      "id": "e56",
+      "type": "istar.ContributionLink",
+      "source": "e49",
+      "target": "e51",
+      "label": "help"
+    },
+    {
+      "id": "e57",
+      "type": "istar.ContributionLink",
+      "source": "e49",
+      "target": "e52",
+      "label": "help"
+    },
+    {
+      "id": "e58",
+      "type": "istar.ContributionLink",
+      "source": "e50",
+      "target": "e51",
+      "label": "hurt"
+    },
+    {
+      "id": "e69",
+      "type": "istar.AndRefinementLink",
+      "source": "e61",
+      "target": "e60"
+    },
+    {
+      "id": "e70",
+      "type": "istar.AndRefinementLink",
+      "source": "e62",
+      "target": "e60"
+    },
+    {
+      "id": "e71",
+      "type": "istar.AndRefinementLink",
+      "source": "e63",
+      "target": "e60"
+    },
+    {
+      "id": "e72",
+      "type": "istar.AndRefinementLink",
+      "source": "e64",
+      "target": "e60"
+    },
+    {
+      "id": "e73",
+      "type": "istar.AndRefinementLink",
+      "source": "e65",
+      "target": "e60"
+    },
+    {
+      "id": "e74",
+      "type": "istar.ContributionLink",
+      "source": "e62",
+      "target": "e66",
+      "label": "help"
+    },
+    {
+      "id": "e75",
+      "type": "istar.ContributionLink",
+      "source": "e63",
+      "target": "e66",
+      "label": "make"
+    },
+    {
+      "id": "e76",
+      "type": "istar.ContributionLink",
+      "source": "e65",
+      "target": "e66",
+      "label": "help"
+    },
+    {
+      "id": "e77",
+      "type": "istar.ContributionLink",
+      "source": "e65",
+      "target": "e67",
+      "label": "hurt"
+    },
+    {
+      "id": "e78",
+      "type": "istar.ContributionLink",
+      "source": "e65",
+      "target": "e68",
+      "label": "hurt"
+    },
+    {
+      "id": "e79",
+      "type": "istar.ContributionLink",
+      "source": "e63",
+      "target": "e67",
+      "label": "hurt"
+    },
+    {
+      "id": "e89",
+      "type": "istar.DependencyLink",
+      "source": "e49",
+      "target": "e88"
+    },
+    {
+      "id": "e90",
+      "type": "istar.DependencyLink",
+      "source": "e88",
+      "target": "e60"
+    },
+    {
+      "id": "e92",
+      "type": "istar.DependencyLink",
+      "source": "e53",
+      "target": "e91"
+    },
+    {
+      "id": "e93",
+      "type": "istar.DependencyLink",
+      "source": "e91",
+      "target": "e66"
+    },
+    {
+      "id": "e95",
+      "type": "istar.DependencyLink",
+      "source": "e63",
+      "target": "e94"
+    },
+    {
+      "id": "e96",
+      "type": "istar.DependencyLink",
+      "source": "e94",
+      "target": "e81"
+    },
+    {
+      "id": "e98",
+      "type": "istar.DependencyLink",
+      "source": "e62",
+      "target": "e97"
+    },
+    {
+      "id": "e99",
+      "type": "istar.DependencyLink",
+      "source": "e97",
+      "target": "e83"
+    },
+    {
+      "id": "e101",
+      "type": "istar.DependencyLink",
+      "source": "e64",
+      "target": "e100"
+    },
+    {
+      "id": "e102",
+      "type": "istar.DependencyLink",
+      "source": "e100",
+      "target": "e85"
+    },
+    {
+      "id": "e104",
+      "type": "istar.DependencyLink",
+      "source": "e50",
+      "target": "e103"
+    },
+    {
+      "id": "e105",
+      "type": "istar.DependencyLink",
+      "source": "e103",
+      "target": "e87"
+    }
+  ],
+  "display": {
+    "e48": {
+      "width": 122,
+      "height": 42
+    },
+    "e49": {
+      "width": 116,
+      "height": 42
+    },
+    "e50": {
+      "width": 128,
+      "height": 42
+    },
+    "e52": {
+      "width": 116,
+      "height": 42
+    },
+    "e53": {
+      "width": 107,
+      "height": 42
+    },
+    "e60": {
+      "width": 131,
+      "height": 42
+    },
+    "e61": {
+      "width": 107,
+      "height": 42
+    },
+    "e62": {
+      "width": 110,
+      "height": 42
+    },
+    "e64": {
+      "width": 101,
+      "height": 42
+    },
+    "e65": {
+      "width": 107,
+      "height": 42
+    },
+    "e66": {
+      "width": 107,
+      "height": 42
+    },
+    "e59": {
+      "backgroundColor": "#9AB6FA"
+    },
+    "e81": {
+      "width": 122,
+      "height": 42
+    },
+    "e83": {
+      "width": 137,
+      "height": 56
+    },
+    "e85": {
+      "width": 110,
+      "height": 42
+    },
+    "e87": {
+      "width": 149,
+      "height": 56
+    },
+    "e88": {
+      "width": 104,
+      "height": 42
+    },
+    "e91": {
+      "width": 101,
+      "height": 42
+    },
+    "e94": {
+      "width": 98,
+      "height": 42
+    },
+    "e103": {
+      "width": 128,
+      "height": 42
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+  "diagram": {
+    "width": 1700,
+    "height": 1100,
+    "name": "Informa.BR - 2. Requisitos finais (com o sistema)",
+    "customProperties": {
+      "Description": "O Informa.BR entra como ator e assume a dependência do cidadão (README, seção 8.2)."
+    }
+  }
+}

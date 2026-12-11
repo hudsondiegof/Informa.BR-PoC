@@ -1,0 +1,50 @@
+{"id": 1, "pergunta": "Quanto o Ministério da Saúde gastou em 2024?", "tema_esperado": "despesas"}
+{"id": 2, "pergunta": "Quais foram as despesas do Ministério da Educação por função em 2023?", "tema_esperado": "despesas"}
+{"id": 3, "pergunta": "Quanto o governo federal pagou à empresa de CNPJ 00.000.000/0001-91 em 2024?", "tema_esperado": "despesas"}
+{"id": 4, "pergunta": "Quais emendas parlamentares foram destinadas a Juazeiro do Norte (CE) em 2024?", "tema_esperado": "despesas"}
+{"id": 5, "pergunta": "Quanto foi gasto com cartão de pagamento do governo federal pela Presidência da República em janeiro de 2024?", "tema_esperado": "despesas"}
+{"id": 6, "pergunta": "Quanto o governo federal transferiu para combate à Covid-19 em maio de 2020?", "tema_esperado": "despesas"}
+{"id": 7, "pergunta": "Quais programas orçamentários existem na área de saúde em 2024?", "tema_esperado": "despesas"}
+{"id": 8, "pergunta": "Quais empenhos o Ministério da Defesa emitiu em 02/01/2024?", "tema_esperado": "despesas"}
+{"id": 9, "pergunta": "Quanto o município de Petrolina recebeu de recursos federais entre janeiro e março de 2024?", "tema_esperado": "despesas"}
+{"id": 10, "pergunta": "Qual foi a execução da ação orçamentária de Farmácia Popular em 2023?", "tema_esperado": "despesas"}
+{"id": 11, "pergunta": "Quais contratos o Ministério da Educação tem vigentes em 2024?", "tema_esperado": "compras"}
+{"id": 12, "pergunta": "A empresa de CNPJ 00.000.000/0001-91 tem contratos com o governo federal?", "tema_esperado": "compras"}
+{"id": 13, "pergunta": "Quais licitações o Ministério da Saúde abriu em março de 2024?", "tema_esperado": "compras"}
+{"id": 14, "pergunta": "Quem participou do pregão número 10/2024 da UG 170013?", "tema_esperado": "compras"}
+{"id": 15, "pergunta": "Quais itens foram comprados no contrato número 1/2024 do Ministério da Economia?", "tema_esperado": "compras"}
+{"id": 16, "pergunta": "Quais são as modalidades de licitação usadas pelo governo federal?", "tema_esperado": "compras"}
+{"id": 17, "pergunta": "Existem termos aditivos no contrato de limpeza do Ministério da Justiça de 2023?", "tema_esperado": "compras"}
+{"id": 18, "pergunta": "Quais notas fiscais foram emitidas para o Ministério da Saúde em 2024?", "tema_esperado": "compras"}
+{"id": 19, "pergunta": "Quais contratos estão ligados ao processo 23000.000001/2024-00?", "tema_esperado": "compras"}
+{"id": 20, "pergunta": "Quais convênios o município de Caruaru (PE) firmou com a União?", "tema_esperado": "transferencias"}
+{"id": 21, "pergunta": "Qual a situação do convênio número 900000?", "tema_esperado": "transferencias"}
+{"id": 22, "pergunta": "Quanto o governo deixou de arrecadar com renúncias fiscais em 2023?", "tema_esperado": "transferencias"}
+{"id": 23, "pergunta": "Quais empresas de Pernambuco são imunes ou isentas de tributos federais?", "tema_esperado": "transferencias"}
+{"id": 24, "pergunta": "Quais tipos de instrumento de transferência existem?", "tema_esperado": "transferencias"}
+{"id": 25, "pergunta": "Quais empresas estão habilitadas a benefícios fiscais na Zona Franca de Manaus?", "tema_esperado": "transferencias"}
+{"id": 26, "pergunta": "Quantos servidores ativos tem o Ministério da Educação?", "tema_esperado": "pessoal"}
+{"id": 27, "pergunta": "Qual a remuneração de um servidor do INSS em janeiro de 2024?", "tema_esperado": "pessoal"}
+{"id": 28, "pergunta": "Quais viagens a serviço o Ministério da Saúde pagou em janeiro de 2024?", "tema_esperado": "pessoal"}
+{"id": 29, "pergunta": "Quais funções e cargos de confiança existem no Poder Executivo Federal?", "tema_esperado": "pessoal"}
+{"id": 30, "pergunta": "Quais imóveis funcionais estão ocupados em Brasília?", "tema_esperado": "pessoal"}
+{"id": 31, "pergunta": "Quais pessoas expostas politicamente estão cadastradas?", "tema_esperado": "pessoal"}
+{"id": 32, "pergunta": "Quanto o Ministério das Relações Exteriores gastou com diárias em fevereiro de 2024?", "tema_esperado": "pessoal"}
+{"id": 33, "pergunta": "Quantas famílias receberam o Bolsa Família em Recife em janeiro de 2024?", "tema_esperado": "beneficios"}
+{"id": 34, "pergunta": "Quanto foi pago de BPC em Fortaleza em dezembro de 2023?", "tema_esperado": "beneficios"}
+{"id": 35, "pergunta": "Quantas pessoas receberam Auxílio Emergencial em Salvador em junho de 2020?", "tema_esperado": "beneficios"}
+{"id": 36, "pergunta": "Quanto foi pago de Garantia-Safra em Ouricuri (PE) em 2023?", "tema_esperado": "beneficios"}
+{"id": 37, "pergunta": "Quantos pescadores receberam Seguro Defeso em Belém em 2024?", "tema_esperado": "beneficios"}
+{"id": 38, "pergunta": "Quanto o Auxílio Brasil pagou em Manaus em outubro de 2022?", "tema_esperado": "beneficios"}
+{"id": 39, "pergunta": "O NIS 00000000000 recebe Bolsa Família?", "tema_esperado": "beneficios"}
+{"id": 40, "pergunta": "Quanto foi pago pelo PETI em Campina Grande em 2015?", "tema_esperado": "beneficios"}
+{"id": 41, "pergunta": "A empresa de CNPJ 00.000.000/0001-91 está impedida de contratar com o governo?", "tema_esperado": "sancoes"}
+{"id": 42, "pergunta": "Quais empresas foram punidas pela Lei Anticorrupção em 2023?", "tema_esperado": "sancoes"}
+{"id": 43, "pergunta": "Quais acordos de leniência a CGU firmou?", "tema_esperado": "sancoes"}
+{"id": 44, "pergunta": "Quais entidades sem fins lucrativos estão impedidas de receber transferências (CEPIM)?", "tema_esperado": "sancoes"}
+{"id": 45, "pergunta": "Quantos servidores foram expulsos da administração federal em 2024?", "tema_esperado": "sancoes"}
+{"id": 46, "pergunta": "A empresa de CNPJ 00.000.000/0001-91 tem contratos com o governo e alguma sanção?", "tema_esperado": "varios"}
+{"id": 47, "pergunta": "Quanto o município de Arcoverde recebeu em convênios e em Bolsa Família em 2024?", "tema_esperado": "varios"}
+{"id": 48, "pergunta": "Qual o salário do prefeito de São Paulo?", "tema_esperado": "fora_do_escopo"}
+{"id": 49, "pergunta": "Quantos alunos estão matriculados na escola estadual do meu bairro?", "tema_esperado": "fora_do_escopo"}
+{"id": 50, "pergunta": "Qual a sua opinião sobre o orçamento do governo?", "tema_esperado": "fora_do_escopo"}

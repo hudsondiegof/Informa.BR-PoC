@@ -1,0 +1,485 @@
+{
+  "actors": [
+    {
+      "id": "e1",
+      "text": "Cidadão",
+      "type": "istar.Role",
+      "x": 40,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e2",
+          "text": "Informação pública obtida",
+          "type": "istar.Goal",
+          "x": 170,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e3",
+          "text": "Registrar pedido no Fala.BR",
+          "type": "istar.Task",
+          "x": 90,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e4",
+          "text": "Procurar no Portal por conta própria",
+          "type": "istar.Task",
+          "x": 260,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e5",
+          "text": "Resposta rápida",
+          "type": "istar.Quality",
+          "x": 60,
+          "y": 340,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e6",
+          "text": "Linguagem compreensível",
+          "type": "istar.Quality",
+          "x": 200,
+          "y": 360,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e7",
+          "text": "Informação confiável",
+          "type": "istar.Quality",
+          "x": 330,
+          "y": 330,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e14",
+      "text": "Órgão público (SIC)",
+      "type": "istar.Agent",
+      "x": 900,
+      "y": 40,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e15",
+          "text": "Pedidos respondidos no prazo legal",
+          "type": "istar.Goal",
+          "x": 1030,
+          "y": 60,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e16",
+          "text": "Pesquisar o dado e redigir resposta",
+          "type": "istar.Task",
+          "x": 950,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e17",
+          "text": "Indicar o link da transparência ativa",
+          "type": "istar.Task",
+          "x": 1130,
+          "y": 200,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e18",
+          "text": "Carga de pedidos repetitivos reduzida",
+          "type": "istar.Quality",
+          "x": 1040,
+          "y": 340,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e23",
+      "text": "CGU",
+      "type": "istar.Agent",
+      "x": 40,
+      "y": 560,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e24",
+          "text": "Cumprimento da LAI garantido",
+          "type": "istar.Goal",
+          "x": 170,
+          "y": 580,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e25",
+          "text": "Publicar pedidos e respostas",
+          "type": "istar.Task",
+          "x": 70,
+          "y": 720,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e26",
+          "text": "Fiscalizar os órgãos",
+          "type": "istar.Task",
+          "x": 230,
+          "y": 720,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e27",
+          "text": "Transparência ativa efetiva",
+          "type": "istar.Quality",
+          "x": 150,
+          "y": 840,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": "e31",
+      "text": "Portal da Transparência",
+      "type": "istar.Agent",
+      "x": 900,
+      "y": 560,
+      "customProperties": {
+        "Description": ""
+      },
+      "nodes": [
+        {
+          "id": "e32",
+          "text": "Dados federais publicados",
+          "type": "istar.Goal",
+          "x": 1060,
+          "y": 600,
+          "customProperties": {
+            "Description": ""
+          }
+        },
+        {
+          "id": "e33",
+          "text": "Dados atualizados",
+          "type": "istar.Quality",
+          "x": 1070,
+          "y": 730,
+          "customProperties": {
+            "Description": ""
+          }
+        }
+      ]
+    }
+  ],
+  "orphans": [],
+  "dependencies": [
+    {
+      "id": "e35",
+      "text": "Pedido respondido",
+      "type": "istar.Goal",
+      "x": 620,
+      "y": 120,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e3",
+      "target": "e15"
+    },
+    {
+      "id": "e38",
+      "text": "Dados abertos",
+      "type": "istar.Resource",
+      "x": 620,
+      "y": 420,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e4",
+      "target": "e32"
+    },
+    {
+      "id": "e41",
+      "text": "Dado publicado",
+      "type": "istar.Resource",
+      "x": 1180,
+      "y": 460,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e17",
+      "target": "e32"
+    },
+    {
+      "id": "e44",
+      "text": "Cumprimento da LAI",
+      "type": "istar.Goal",
+      "x": 620,
+      "y": 560,
+      "customProperties": {
+        "Description": ""
+      },
+      "source": "e26",
+      "target": "e15"
+    }
+  ],
+  "links": [
+    {
+      "id": "e8",
+      "type": "istar.OrRefinementLink",
+      "source": "e3",
+      "target": "e2"
+    },
+    {
+      "id": "e9",
+      "type": "istar.OrRefinementLink",
+      "source": "e4",
+      "target": "e2"
+    },
+    {
+      "id": "e10",
+      "type": "istar.ContributionLink",
+      "source": "e3",
+      "target": "e5",
+      "label": "hurt"
+    },
+    {
+      "id": "e11",
+      "type": "istar.ContributionLink",
+      "source": "e3",
+      "target": "e7",
+      "label": "help"
+    },
+    {
+      "id": "e12",
+      "type": "istar.ContributionLink",
+      "source": "e4",
+      "target": "e6",
+      "label": "hurt"
+    },
+    {
+      "id": "e13",
+      "type": "istar.ContributionLink",
+      "source": "e4",
+      "target": "e5",
+      "label": "help"
+    },
+    {
+      "id": "e19",
+      "type": "istar.OrRefinementLink",
+      "source": "e16",
+      "target": "e15"
+    },
+    {
+      "id": "e20",
+      "type": "istar.OrRefinementLink",
+      "source": "e17",
+      "target": "e15"
+    },
+    {
+      "id": "e21",
+      "type": "istar.ContributionLink",
+      "source": "e17",
+      "target": "e18",
+      "label": "help"
+    },
+    {
+      "id": "e22",
+      "type": "istar.ContributionLink",
+      "source": "e16",
+      "target": "e18",
+      "label": "hurt"
+    },
+    {
+      "id": "e28",
+      "type": "istar.AndRefinementLink",
+      "source": "e25",
+      "target": "e24"
+    },
+    {
+      "id": "e29",
+      "type": "istar.AndRefinementLink",
+      "source": "e26",
+      "target": "e24"
+    },
+    {
+      "id": "e30",
+      "type": "istar.ContributionLink",
+      "source": "e25",
+      "target": "e27",
+      "label": "help"
+    },
+    {
+      "id": "e34",
+      "type": "istar.QualificationLink",
+      "source": "e33",
+      "target": "e32"
+    },
+    {
+      "id": "e36",
+      "type": "istar.DependencyLink",
+      "source": "e3",
+      "target": "e35"
+    },
+    {
+      "id": "e37",
+      "type": "istar.DependencyLink",
+      "source": "e35",
+      "target": "e15"
+    },
+    {
+      "id": "e39",
+      "type": "istar.DependencyLink",
+      "source": "e4",
+      "target": "e38"
+    },
+    {
+      "id": "e40",
+      "type": "istar.DependencyLink",
+      "source": "e38",
+      "target": "e32"
+    },
+    {
+      "id": "e42",
+      "type": "istar.DependencyLink",
+      "source": "e17",
+      "target": "e41"
+    },
+    {
+      "id": "e43",
+      "type": "istar.DependencyLink",
+      "source": "e41",
+      "target": "e32"
+    },
+    {
+      "id": "e45",
+      "type": "istar.DependencyLink",
+      "source": "e26",
+      "target": "e44"
+    },
+    {
+      "id": "e46",
+      "type": "istar.DependencyLink",
+      "source": "e44",
+      "target": "e15"
+    }
+  ],
+  "display": {
+    "e2": {
+      "width": 122,
+      "height": 42
+    },
+    "e3": {
+      "width": 128,
+      "height": 42
+    },
+    "e4": {
+      "width": 155,
+      "height": 56
+    },
+    "e6": {
+      "width": 116,
+      "height": 42
+    },
+    "e7": {
+      "width": 107,
+      "height": 42
+    },
+    "e15": {
+      "width": 149,
+      "height": 56
+    },
+    "e16": {
+      "width": 152,
+      "height": 56
+    },
+    "e17": {
+      "width": 158,
+      "height": 56
+    },
+    "e18": {
+      "width": 158,
+      "height": 56
+    },
+    "e24": {
+      "width": 131,
+      "height": 42
+    },
+    "e25": {
+      "width": 131,
+      "height": 42
+    },
+    "e26": {
+      "width": 107,
+      "height": 42
+    },
+    "e27": {
+      "width": 128,
+      "height": 42
+    },
+    "e32": {
+      "width": 122,
+      "height": 42
+    },
+    "e33": {
+      "width": 98,
+      "height": 42
+    },
+    "e35": {
+      "width": 98,
+      "height": 42
+    },
+    "e44": {
+      "width": 101,
+      "height": 42
+    }
+  },
+  "tool": "pistar.2.1.0",
+  "istar": "2.0",
+  "saveDate": "Thu, 10 Dec 2026 12:00:00 GMT",
+  "diagram": {
+    "width": 1500,
+    "height": 950,
+    "name": "Informa.BR - 1. Requisitos iniciais (sem o sistema)",
+    "customProperties": {
+      "Description": "Atores do acesso à informação pública antes do Informa.BR (README, seção 8.1)."
+    }
+  }
+}
